@@ -2,10 +2,6 @@
 
 A multi-agent research pipeline that plans web searches, executes them in parallel, synthesizes findings into a long-form report, and emails the result through SendGrid, with a Gradio UI for interactive use.
 
-## Project Name
-
-**Deep Research Agent System**
-
 ## What This Project Does
 
 This project takes a user query and runs a staged AI workflow:
